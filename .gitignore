@@ -1,26 +1,19 @@
 # Virtual Environment
 venv/
-env/
 *.pyc
 __pycache__/
 
 # Database
 *.db
-*.sqlite3
+legal_bot.db
 
 # Environment variables
 .env
-*.env
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# PDFs (too large for GitHub)
+data/Raw/*.pdf
+*.pdf
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
-
-# Streamlit
-.streamlit/secrets.toml

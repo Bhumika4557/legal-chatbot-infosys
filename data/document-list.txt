@@ -1,0 +1,38 @@
+LEGAL DOCUMENTS COLLECTED
+=========================
+Date: 17 October 2025
+By: Bhumika Baghel
+
+Downloaded PDFs (in Raw folder):
+--------------------------------
+
+1. Indian Penal Code (IPC), 1860
+   - File: IPC.pdf
+   - Source: India Code Website
+   - Status: ✓ Downloaded
+
+2. Code of Criminal Procedure (CrPC), 1973
+   - File: CrPC_1973.pdf
+   - Source: India Code Website
+   - Status: ✓ Downloaded
+
+3. Indian Evidence Act, 1872
+   - File: Evidence_Act_1872.pdf
+   - Source: India Code Website
+   - Status: ✓ Downloaded
+
+4. Information Technology Act, 2000
+   - File: IT_Act_2000.pdf
+   - Source: India Code Website
+   - Status: ✓ Downloaded
+
+5. Constitution of India
+   - File: Constitution.pdf
+   - Source: S3WAAS Website
+   - Status: ✓ Downloaded
+
+Notes:
+------
+- All PDFs stored in data/Raw folder
+- Will process these PDFs later for text extraction
+- PDFs not uploaded to GitHub (too large)
