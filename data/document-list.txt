@@ -36,3 +36,4 @@ Notes:
 - All PDFs stored in data/Raw folder
 - Will process these PDFs later for text extraction
 - PDFs not uploaded to GitHub (too large)
+- Ready for processing with PyPDF2/pdfplumber

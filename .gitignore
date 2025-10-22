@@ -1,5 +1,6 @@
 # Virtual Environment
 venv/
+env/
 *.pyc
 __pycache__/
 
@@ -10,7 +11,7 @@ legal_bot.db
 # Environment variables
 .env
 
-# PDFs (too large for GitHub)
+# PDF files (too large)
 data/Raw/*.pdf
 *.pdf
 
